@@ -240,6 +240,13 @@ a {
     justify-content: center;
 }
 
+.sidenotes {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    height: 100%;
+}
+
 .announcements {
     display: flex;
     flex-direction: column;
