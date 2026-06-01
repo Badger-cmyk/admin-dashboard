@@ -276,3 +276,44 @@ a {
 .announcement p {
     font-size: 0.85rem;
 }
+
+.trending {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.trending h4 {
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.trending-card {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    gap: 1rem;
+}
+
+.trend {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.trend .user-at {
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.trend .trend-about {
+    font-size: 0.8rem;
+}
+
+.user-at-trend-about {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
