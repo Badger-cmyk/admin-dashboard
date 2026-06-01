@@ -20,6 +20,8 @@ img {
         "sidebar main";
 }
 
+/* header */
+
 .header {
     grid-area: header;
 }
@@ -77,4 +79,47 @@ img {
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+.header-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+.avatar-greeting {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.avatar-greeting img {
+    height: 40px;
+    width: 40px;
+}
+
+.greeting {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.greeting p:first-child {
+    font-size: 0.5rem;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.buttons button {
+    border: none;
+    border-radius: 20px;
+    padding: 0.3rem;
+    width: 4rem;
+    color: white;
+    background-color: skyblue;
 }
