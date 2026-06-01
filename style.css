@@ -239,3 +239,40 @@ a {
     align-items: center;
     justify-content: center;
 }
+
+.announcements {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.announcement-card {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    gap: 1rem;
+}
+
+.announcements h4 {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.announcement {
+    display: flex;
+    flex-direction: column;
+}
+
+.announcement hr{
+    margin: 0.8rem 0 0 0;
+}
+
+.announcement h4 {
+    font-size: 0.9rem
+}
+
+.announcement p {
+    font-size: 0.85rem;
+}
